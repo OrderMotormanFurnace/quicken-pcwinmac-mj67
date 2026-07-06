@@ -1,4 +1,4 @@
-# 
+# 高级 Quicken 扩展 Mac OS版 | 开源 Quicken 扩展 PC Windows版。集成 数字签名 和 自定义工作流，跨平台性能最大化。
 
 
 
